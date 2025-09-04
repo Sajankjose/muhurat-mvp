@@ -1,0 +1,39 @@
+{
+  "id": "demoC",
+  "suggested_name": "Lakshmi 2025",
+  "portfolio": [
+    {
+      "symbol": "HDFCBANK",
+      "alloc_pct": 40,
+      "qty": 20,
+      "why_short": "Blue\u2011chip banking; core anchor."
+    },
+    {
+      "symbol": "ITC",
+      "alloc_pct": 30,
+      "qty": 25,
+      "why_short": "Dividends and stability."
+    },
+    {
+      "symbol": "NTPC",
+      "alloc_pct": 20,
+      "qty": 30,
+      "why_short": "Defensive utilities; cash yield."
+    },
+    {
+      "symbol": "MARICO",
+      "alloc_pct": 10,
+      "qty": 10,
+      "why_short": "FMCG safety buffer."
+    }
+  ],
+  "expected_spend": 98500,
+  "constraints_applied": [
+    "sector_cap",
+    "largecap_floor",
+    "rounding"
+  ],
+  "rationales": {
+    "overall": "Built for a conservative profile with emphasis on stability and income, the basket leans into high\u2011quality large\u2011caps and dividend payers. HDFC Bank and ITC provide the core ballast, while NTPC and Marico add defensive characteristics and predictable cash flows. We keep concentration and sector caps within prudent limits and avoid small\u2011cap volatility. This mix aims for a smoother journey around the festive window, prioritising protection first. Disclaimer: These are investment ideas, not advice. Market risks apply."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "demoA",
+  "suggested_name": "Diya of Growth",
+  "portfolio": [
+    {
+      "symbol": "TATAMOTORS",
+      "alloc_pct": 25,
+      "qty": 20,
+      "why_short": "EV and premiumisation; torque."
+    },
+    {
+      "symbol": "ADANIENT",
+      "alloc_pct": 25,
+      "qty": 10,
+      "why_short": "Infra & adjacencies; cyclical beta."
+    },
+    {
+      "symbol": "IRCTC",
+      "alloc_pct": 20,
+      "qty": 15,
+      "why_short": "Monopoly economics; structural demand."
+    },
+    {
+      "symbol": "INFY",
+      "alloc_pct": 15,
+      "qty": 6,
+      "why_short": "Quality stabiliser in risk\u2011tilted mix."
+    },
+    {
+      "symbol": "VBL",
+      "alloc_pct": 15,
+      "qty": 12,
+      "why_short": "Consumption play; distribution scale."
+    }
+  ],
+  "expected_spend": 74200,
+  "constraints_applied": [
+    "single_stock_cap",
+    "mid_small_quota",
+    "rounding"
+  ],
+  "rationales": {
+    "overall": "For an aggressive profile seeking festive\u2011rally participation, this satellite\u2011heavy mix emphasises growth and cyclicals while retaining a quality counterweight. Tata Motors and Adani Enterprises tilt towards operating leverage and infra momentum; IRCTC provides structural demand support. Infosys tempers volatility, and Varun Beverages adds a consumption vector. Concentration and risk caps are enforced, but the basket will exhibit higher variability. Disclaimer: These are investment ideas, not advice. Market risks apply."
+  }
+}

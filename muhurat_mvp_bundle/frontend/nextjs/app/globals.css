@@ -1,0 +1,4 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+
+body { @apply bg-orange-50 text-slate-900; }
+.diyaa { background-image: radial-gradient(circle, rgba(255,255,255,.9), rgba(255,200,120,.4)); }

@@ -1,0 +1,11 @@
+symbol,name,sector,market_cap_bucket,conviction,risk,liquidity_score,dividend_yield,eligible,max_weight,thesis_short
+INFY,Infosys,IT,Large,0.82,0.35,0.90,1.9,true,0.35,"Large-cap IT; demand resilience; margin levers."
+HDFCBANK,HDFC Bank,Financials,Large,0.86,0.40,0.95,1.2,true,0.35,"Core banking franchise; credit growth; strong CASA."
+ITC,ITC,FMCG,Large,0.70,0.30,0.88,3.2,true,0.35,"Dividend stability; FMCG momentum; cashflows."
+MARICO,Marico,FMCG,Large,0.68,0.32,0.80,1.5,true,0.30,"Defensive FMCG; margins improving; steady demand."
+TATAMOTORS,Tata Motors,Auto,Large,0.74,0.55,0.82,0.0,true,0.30,"EV pipeline; JLR turnaround; operating leverage."
+IRCTC,IRCTC,Travel & Tourism,Mid,0.62,0.48,0.76,0.6,true,0.25,"Railways monopoly benefits; high ROE; asset-light."
+RELIANCE,Reliance Industries,Energy,Large,0.80,0.45,0.93,0.3,true,0.35,"Diversified energy & retail; digital optionality."
+VBL,Varun Beverages,FMCG,Large,0.66,0.52,0.78,0.1,true,0.25,"Bottling scale; distribution strength; consumption."
+NTPC,NTPC,Power,Large,0.60,0.28,0.84,4.0,true,0.30,"Defensive utilities; regulated returns; dividends."
+ZOMATO,Zomato,Consumer Services,Mid,0.55,0.65,0.75,0.0,true,0.20,"New-age consumption; improving unit economics."

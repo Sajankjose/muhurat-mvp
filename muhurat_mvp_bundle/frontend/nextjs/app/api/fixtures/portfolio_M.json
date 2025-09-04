@@ -1,0 +1,45 @@
+{
+  "id": "demoM",
+  "suggested_name": "Shubh Laabh 2025",
+  "portfolio": [
+    {
+      "symbol": "INFY",
+      "alloc_pct": 30,
+      "qty": 9,
+      "why_short": "Large-cap IT; stabiliser role."
+    },
+    {
+      "symbol": "HDFCBANK",
+      "alloc_pct": 25,
+      "qty": 12,
+      "why_short": "Core banking strength; anchor."
+    },
+    {
+      "symbol": "MARICO",
+      "alloc_pct": 20,
+      "qty": 15,
+      "why_short": "FMCG defensiveness; margins."
+    },
+    {
+      "symbol": "ITC",
+      "alloc_pct": 15,
+      "qty": 18,
+      "why_short": "Dividend stability; low beta."
+    },
+    {
+      "symbol": "TATAMOTORS",
+      "alloc_pct": 10,
+      "qty": 4,
+      "why_short": "EV growth kicker."
+    }
+  ],
+  "expected_spend": 49350,
+  "constraints_applied": [
+    "sector_cap",
+    "single_stock_cap",
+    "rounding"
+  ],
+  "rationales": {
+    "overall": "Designed as a balanced core\u2011satellite mix for a moderate profile, this portfolio anchors on large\u2011cap quality (Infosys, HDFC Bank) to provide stability and liquidity, while FMCG names (Marico, ITC) buffer short\u2011term swings through steady cash flows and dividends. Tata Motors adds a measured growth kicker linked to EV and premiumisation trends without dominating risk. Allocation caps keep single\u2011stock and sector exposures in check, and weights are sized for Muhurat execution practicality. The goal is a calm ride with sensible participation in India\u2019s growth, suited for investors who value steadiness with a dash of momentum. Disclaimer: These are investment ideas, not advice. Market risks apply."
+  }
+}

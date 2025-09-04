@@ -1,0 +1,30 @@
+{
+  "conservative": {
+    "name": "Anand",
+    "age": 60,
+    "city": "Kochi",
+    "risk": "C",
+    "budget": 100000
+  },
+  "moderate": {
+    "name": "Ramesh",
+    "age": 38,
+    "city": "Kochi",
+    "risk": "M",
+    "budget": 50000
+  },
+  "aggressive": {
+    "name": "Rahul",
+    "age": 35,
+    "city": "Mumbai",
+    "risk": "A",
+    "budget": 75000
+  },
+  "first_timer": {
+    "name": "Priya",
+    "age": 25,
+    "city": "Chennai",
+    "risk": "M",
+    "budget": 20000
+  }
+}

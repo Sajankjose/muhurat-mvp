@@ -1,0 +1,14 @@
+Persona:
+- Age: {{age}}, City: {{city}}, Risk: {{risk_target}}
+- Traits: {{persona_tags}}
+
+Portfolio (alloc %):
+{{weights_and_sectors}}
+
+Stock notes:
+{{stock_to_thesis}}
+
+Write:
+(a) 120–160 word overall rationale tailored to the persona.
+(b) 1–2 lines for each stock explaining role and why included.
+End with the disclaimer line (verbatim).
